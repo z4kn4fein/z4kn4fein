@@ -20,9 +20,9 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#67](https://github.com/configcat/swift-sdk/pull/67) in [configcat/swift-sdk](https://github.com/configcat/swift-sdk)
-2. 🗣 Commented on [#285](https://github.com/z4kn4fein/stashbox/issues/285#issuecomment-7277003915) in [z4kn4fein/stashbox](https://github.com/z4kn4fein/stashbox)
-3. 💪 Opened PR [#68](https://github.com/configcat/cli/pull/68) in [configcat/cli](https://github.com/configcat/cli)
-4. 🎉 Merged PR [#737](https://github.com/configcat/docs/pull/737) in [configcat/docs](https://github.com/configcat/docs)
-5. 💪 Opened PR [#737](https://github.com/configcat/docs/pull/737) in [configcat/docs](https://github.com/configcat/docs)
+1. 🗣 Commented on [#285](https://github.com/z4kn4fein/stashbox/issues/285#issuecomment-7364178623) in [z4kn4fein/stashbox](https://github.com/z4kn4fein/stashbox)
+2. 🗣 Commented on [#266](https://github.com/z4kn4fein/stashbox/pull/266#issuecomment-7353022531) in [z4kn4fein/stashbox](https://github.com/z4kn4fein/stashbox)
+3. 🗣 Commented on [#280](https://github.com/z4kn4fein/stashbox/pull/280#issuecomment-7352847695) in [z4kn4fein/stashbox](https://github.com/z4kn4fein/stashbox)
+4. 🚀 Published release [v6.0.1](https://github.com/z4kn4fein/stashbox-extensions-dependencyinjection/releases/tag/v6.0.1) in [z4kn4fein/stashbox-extensions-dependencyinjection](https://github.com/z4kn4fein/stashbox-extensions-dependencyinjection)
+5. 🚀 Published release [v6.0.1](https://github.com/z4kn4fein/stashbox-extensions-dependencyinjection/releases/tag/v6.0.1) in [z4kn4fein/stashbox-extensions-dependencyinjection](https://github.com/z4kn4fein/stashbox-extensions-dependencyinjection)
 <!--END_SECTION:activity-->
