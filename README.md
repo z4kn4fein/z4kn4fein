@@ -20,9 +20,9 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v0.2.0](https://github.com/configcat/rust-sdk/releases/tag/v0.2.0) in [configcat/rust-sdk](https://github.com/configcat/rust-sdk)
-2. 💪 Opened PR [#746](https://github.com/configcat/docs/pull/746) in [configcat/docs](https://github.com/configcat/docs)
-3. 🎉 Merged PR [#18](https://github.com/configcat/rust-sdk/pull/18) in [configcat/rust-sdk](https://github.com/configcat/rust-sdk)
-4. 🎉 Merged PR [#744](https://github.com/configcat/docs/pull/744) in [configcat/docs](https://github.com/configcat/docs)
-5. 💪 Opened PR [#18](https://github.com/configcat/rust-sdk/pull/18) in [configcat/rust-sdk](https://github.com/configcat/rust-sdk)
+1. 🎉 Merged PR [#746](https://github.com/configcat/docs/pull/746) in [configcat/docs](https://github.com/configcat/docs)
+2. 🚀 Published release [v0.2.0](https://github.com/configcat/rust-sdk/releases/tag/v0.2.0) in [configcat/rust-sdk](https://github.com/configcat/rust-sdk)
+3. 💪 Opened PR [#746](https://github.com/configcat/docs/pull/746) in [configcat/docs](https://github.com/configcat/docs)
+4. 🎉 Merged PR [#18](https://github.com/configcat/rust-sdk/pull/18) in [configcat/rust-sdk](https://github.com/configcat/rust-sdk)
+5. 🎉 Merged PR [#744](https://github.com/configcat/docs/pull/744) in [configcat/docs](https://github.com/configcat/docs)
 <!--END_SECTION:activity-->
