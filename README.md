@@ -20,9 +20,9 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#285](https://github.com/z4kn4fein/stashbox/issues/285#issuecomment-7364178623) in [z4kn4fein/stashbox](https://github.com/z4kn4fein/stashbox)
-2. 🗣 Commented on [#266](https://github.com/z4kn4fein/stashbox/pull/266#issuecomment-7353022531) in [z4kn4fein/stashbox](https://github.com/z4kn4fein/stashbox)
-3. 🗣 Commented on [#280](https://github.com/z4kn4fein/stashbox/pull/280#issuecomment-7352847695) in [z4kn4fein/stashbox](https://github.com/z4kn4fein/stashbox)
-4. 🚀 Published release [v6.0.1](https://github.com/z4kn4fein/stashbox-extensions-dependencyinjection/releases/tag/v6.0.1) in [z4kn4fein/stashbox-extensions-dependencyinjection](https://github.com/z4kn4fein/stashbox-extensions-dependencyinjection)
-5. 🚀 Published release [v6.0.1](https://github.com/z4kn4fein/stashbox-extensions-dependencyinjection/releases/tag/v6.0.1) in [z4kn4fein/stashbox-extensions-dependencyinjection](https://github.com/z4kn4fein/stashbox-extensions-dependencyinjection)
+1. 💪 Opened PR [#18](https://github.com/configcat/rust-sdk/pull/18) in [configcat/rust-sdk](https://github.com/configcat/rust-sdk)
+2. 🚀 Published release [v2.8.0](https://github.com/configcat/cli/releases/tag/v2.8.0) in [configcat/cli](https://github.com/configcat/cli)
+3. 🎉 Merged PR [#68](https://github.com/configcat/cli/pull/68) in [configcat/cli](https://github.com/configcat/cli)
+4. 💪 Opened PR [#744](https://github.com/configcat/docs/pull/744) in [configcat/docs](https://github.com/configcat/docs)
+5. 🗣 Commented on [#285](https://github.com/z4kn4fein/stashbox/issues/285#issuecomment-7364178623) in [z4kn4fein/stashbox](https://github.com/z4kn4fein/stashbox)
 <!--END_SECTION:activity-->
