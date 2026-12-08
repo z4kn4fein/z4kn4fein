@@ -20,9 +20,9 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#282](https://github.com/z4kn4fein/stashbox/pull/282#issuecomment-7478831881) in [z4kn4fein/stashbox](https://github.com/z4kn4fein/stashbox)
-2. 🔒 Closed issue [#285](https://github.com/z4kn4fein/stashbox/issues/285) in [z4kn4fein/stashbox](https://github.com/z4kn4fein/stashbox)
-3. 🗣 Commented on [#232](https://github.com/z4kn4fein/stashbox/issues/232#issuecomment-7478742245) in [z4kn4fein/stashbox](https://github.com/z4kn4fein/stashbox)
-4. 🔒 Closed issue [#232](https://github.com/z4kn4fein/stashbox/issues/232) in [z4kn4fein/stashbox](https://github.com/z4kn4fein/stashbox)
-5. 🗣 Commented on [#3176](https://github.com/microsoft/ApplicationInsights-dotnet/issues/3176#issuecomment-7478682437) in [microsoft/ApplicationInsights-dotnet](https://github.com/microsoft/ApplicationInsights-dotnet)
+1. ℹ️ Labeled PR [#754](https://github.com/configcat/docs/pull/754) in [configcat/docs](https://github.com/configcat/docs)
+2. 💪 Opened PR [#754](https://github.com/configcat/docs/pull/754) in [configcat/docs](https://github.com/configcat/docs)
+3. 🗣 Commented on [#282](https://github.com/z4kn4fein/stashbox/pull/282#issuecomment-7478831881) in [z4kn4fein/stashbox](https://github.com/z4kn4fein/stashbox)
+4. 🔒 Closed issue [#285](https://github.com/z4kn4fein/stashbox/issues/285) in [z4kn4fein/stashbox](https://github.com/z4kn4fein/stashbox)
+5. 🗣 Commented on [#232](https://github.com/z4kn4fein/stashbox/issues/232#issuecomment-7478742245) in [z4kn4fein/stashbox](https://github.com/z4kn4fein/stashbox)
 <!--END_SECTION:activity-->
