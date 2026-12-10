@@ -20,9 +20,9 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#754](https://github.com/configcat/docs/pull/754) in [configcat/docs](https://github.com/configcat/docs)
-2. 🔓 Reopened issue [#7](https://github.com/configcat/openfeature-dart/issues/7) in [configcat/openfeature-dart](https://github.com/configcat/openfeature-dart)
-3. ℹ️ Labeled issue [#7](https://github.com/configcat/openfeature-dart/issues/7) in [configcat/openfeature-dart](https://github.com/configcat/openfeature-dart)
-4. ℹ️ Unlabeled issue [#7](https://github.com/configcat/openfeature-dart/issues/7) in [configcat/openfeature-dart](https://github.com/configcat/openfeature-dart)
-5. 🔓 Reopened issue [#8](https://github.com/configcat/openfeature-dart/issues/8) in [configcat/openfeature-dart](https://github.com/configcat/openfeature-dart)
+1. 🚀 Published release [v9.2.3](https://github.com/configcat/php-sdk/releases/tag/v9.2.3) in [configcat/php-sdk](https://github.com/configcat/php-sdk)
+2. 🎉 Merged PR [#65](https://github.com/configcat/php-sdk/pull/65) in [configcat/php-sdk](https://github.com/configcat/php-sdk)
+3. 🚀 Published release [v0.2.1](https://github.com/configcat/openfeature-ruby/releases/tag/v0.2.1) in [configcat/openfeature-ruby](https://github.com/configcat/openfeature-ruby)
+4. 🎉 Merged PR [#5](https://github.com/configcat/openfeature-ruby/pull/5) in [configcat/openfeature-ruby](https://github.com/configcat/openfeature-ruby)
+5. 💪 Opened PR [#65](https://github.com/configcat/php-sdk/pull/65) in [configcat/php-sdk](https://github.com/configcat/php-sdk)
 <!--END_SECTION:activity-->
